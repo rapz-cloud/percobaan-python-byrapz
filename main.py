@@ -34,6 +34,7 @@ tur.write("", align="center", font=("Arial", 24, "bold"))
 text = "I LOVE YOU"
 tur.clear()
 
+#uss
 current = ""
 for char in text:
     current += char
